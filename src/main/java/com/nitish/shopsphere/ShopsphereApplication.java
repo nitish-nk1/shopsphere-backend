@@ -8,7 +8,7 @@ public class ShopsphereApplication {
 
 	public static void main(String[] args) {
 		SpringApplication.run(ShopsphereApplication.class, args);
-		System.out.println("Hello world");
+
 	}
 
 }
